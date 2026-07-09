@@ -1,0 +1,16 @@
+# Match Operator Example
+$userInput = Read-Host "Enter a number"
+if ($userInput -match '^\d+$') {
+    Write-Host "Good job! You entered a valid whole number: $userInput"
+} else {
+    Write-Host "Try again! You didn't enter a number."
+}
+
+# Test 2
+# NotLike Operator Example
+$documentName = Read-Host "Enter the name of a document"
+if ($documentName -notlike "*.txt") {
+    Write-Host "The document is not a text file."
+} else {
+    Write-Host "The document is a text file."
+}
